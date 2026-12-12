@@ -13,7 +13,7 @@ local playerGui = player:WaitForChild("PlayerGui")
 
 --// Screen GUI
 local ScreenGui = Instance.new("ScreenGui")
-ScreenGui.Name = "CompactSliderGUI"
+ScreenGui.Name = "Shinigami Scripts"
 ScreenGui.ResetOnSpawn = false
 ScreenGui.Parent = playerGui
 
