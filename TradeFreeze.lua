@@ -75,7 +75,7 @@ local function CreateToggle(name, labelText, yPosition, callback)
         enabled = not enabled
         toggle.Text = enabled and "ON" or "OFF"
         toggle.BackgroundColor3 = enabled
-            and Color3.fromRGB(70, 70, 70)
+            and Color3.fromRGB(0, 200, 80)
             or Color3.fromRGB(45, 45, 45)
 
         callback(enabled) -- Runs the matching script when toggled ON or OFF.
