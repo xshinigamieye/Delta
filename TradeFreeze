@@ -29,7 +29,7 @@ local Title = Instance.new("TextLabel")
 Title.Name = "Title"
 Title.Size = UDim2.new(1, 0, 0, 34)
 Title.BackgroundTransparency = 1
-Title.Text = "MY GUI"
+Title.Text = "Shinigami Scripts"
 Title.TextColor3 = Color3.fromRGB(255, 255, 255)
 Title.TextSize = 18
 Title.Font = Enum.Font.GothamBold
@@ -85,10 +85,10 @@ local function CreateToggle(name, labelText, yPosition, callback)
 end
 
 --// TOGGLE 1
-CreateToggle("Toggle1", "Feature 1", 45, function(enabled)
+CreateToggle("Toggle1", "Trade Freeze", 45, function(enabled)
     if enabled then
-        -- ADD YOUR FIRST SCRIPT'S ON CODE HERE
-        print("Feature 1 ON")
+            loadstring(game:HttpGet("https://raw.githubusercontent.com/xshinigamieye/Zyth/refs/heads/main/Tradee"))()
+        print("Wait 10 minutes")
     else
         -- ADD YOUR FIRST SCRIPT'S OFF / CLEANUP CODE HERE
         print("Feature 1 OFF")
@@ -96,10 +96,11 @@ CreateToggle("Toggle1", "Feature 1", 45, function(enabled)
 end)
 
 --// TOGGLE 2
-CreateToggle("Toggle2", "Feature 2", 85, function(enabled)
+CreateToggle("Toggle2", "Add Fruits", 85, function(enabled)
     if enabled then
+            loadstring(game:HttpGet("https://raw.githubusercontent.com/xshinigamieye/Zyth/refs/heads/main/Tradee"))()
         -- ADD YOUR SECOND SCRIPT'S ON CODE HERE
-        print("Feature 2 ON")
+        print("Wait 10 minutes")
     else
         -- ADD YOUR SECOND SCRIPT'S OFF / CLEANUP CODE HERE
         print("Feature 2 OFF")
@@ -107,10 +108,11 @@ CreateToggle("Toggle2", "Feature 2", 85, function(enabled)
 end)
 
 --// TOGGLE 3
-CreateToggle("Toggle3", "Feature 3", 125, function(enabled)
+CreateToggle("Toggle3", "Auto Accept", 125, function(enabled)
     if enabled then
+            loadstring(game:HttpGet("https://raw.githubusercontent.com/xshinigamieye/Zyth/refs/heads/main/Tradee"))()
         -- ADD YOUR THIRD SCRIPT'S ON CODE HERE
-        print("Feature 3 ON")
+        print("Wait 10 minutes")
     else
         -- ADD YOUR THIRD SCRIPT'S OFF / CLEANUP CODE HERE
         print("Feature 3 OFF")
