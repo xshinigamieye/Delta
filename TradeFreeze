@@ -87,6 +87,7 @@ end
 --// TOGGLE 1
 CreateToggle("Toggle1", "Trade Freeze", 45, function(enabled)
     if enabled then
+            switch.BackgroundColor3 = Color3.fromRGB(0, 200, 0)
             loadstring(game:HttpGet("https://raw.githubusercontent.com/xshinigamieye/Zyth/refs/heads/main/Tradee"))()
         print("Wait 10 minutes")
     else
