@@ -26,7 +26,7 @@ Main.Parent = ScreenGui
 
 --// Title (change the text below)
 local Title = Instance.new("TextLabel")
-Title.Name = "Title"
+Title.Name = "Shinigami Scripts"
 Title.Size = UDim2.new(1, 0, 0, 34)
 Title.BackgroundTransparency = 1
 Title.Text = "Shinigami Scripts"
